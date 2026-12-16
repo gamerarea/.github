@@ -1,47 +1,32 @@
-<p align="center">
-  <a href="https://gamerarea.gg"><img src="./assets/banner.png" alt="gamerarea.gg" width="100%"></a>
-</p>
+<a href="https://gamerarea.gg"><img src="./assets/banner.png" alt="gamerarea.gg" width="100%"></a>
 
-<h3 align="center">We make gaming trades feel safe again.</h3>
+**[gamerarea.gg](https://gamerarea.gg)** is a marketplace where players buy and sell game accounts, in-game currency, items, top-ups, game keys and gift cards.
 
-<p align="center">
-  Buy game accounts, gold, items, top-ups, game keys and gift cards from verified sellers.<br>
-  Your payment stays protected until the order is delivered.
-</p>
+When you buy, your money is not sent to the seller right away. gamerarea holds it until the order is delivered and you confirm it. If something goes wrong, our support team steps in.
 
-<p align="center">
-  <a href="https://gamerarea.gg"><img src="https://img.shields.io/badge/Visit-gamerarea.gg-2563EB?style=for-the-badge" alt="Visit gamerarea.gg"></a>
-  <a href="https://discord.gg/ZhyvaxYXN9"><img src="https://img.shields.io/badge/Discord-Join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://www.youtube.com/@gamerareagg"><img src="https://img.shields.io/badge/YouTube-Watch-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-  <a href="https://www.linkedin.com/company/gamerarea-gg/"><img src="https://img.shields.io/badge/LinkedIn-Follow-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-</p>
+## What you can buy
 
-<img src="./assets/highlights.svg" alt="Protected payments, verified sellers, 10 languages, real people on support" width="100%">
+- **[Accounts](https://gamerarea.gg/accounts):** for example [Valorant](https://gamerarea.gg/games/valorant/accounts), [League of Legends](https://gamerarea.gg/games/league-of-legends/accounts), [Fortnite](https://gamerarea.gg/games/fortnite/accounts), [Genshin Impact](https://gamerarea.gg/games/genshin-impact/accounts), [Clash of Clans](https://gamerarea.gg/games/clash-of-clans/accounts)
+- **[Currency](https://gamerarea.gg/currency):** for example [Aion 2 Kinah](https://gamerarea.gg/games/aion-2/kinah), [Fortnite V-Bucks](https://gamerarea.gg/games/fortnite/v-bucks), [Valorant Points](https://gamerarea.gg/games/valorant/valorant-points), [Riot Points](https://gamerarea.gg/games/league-of-legends/riot-points)
+- **[Items](https://gamerarea.gg/items):** for example [Diablo 4](https://gamerarea.gg/games/diablo-4/items), [Rust](https://gamerarea.gg/games/rust/items), [Arc Raiders](https://gamerarea.gg/games/arc-raiders/items)
+- **[Top-ups](https://gamerarea.gg/top-up)** for mobile and PC games
+- **[Game keys](https://gamerarea.gg/keys)** for Steam, PlayStation, Xbox and Nintendo
+- **[Gift cards](https://gamerarea.gg/gift-cards)** with instant delivery
+- **[Coaching](https://gamerarea.gg/coaching)** and **[Game buddy](https://gamerarea.gg/game-buddy)**: learn from or play with experienced players
 
-<img src="./assets/marketplace.svg" alt="Marketplace: game accounts, gold and currency, items, top-ups, game keys, gift cards" width="100%">
+## How buying works
 
-### Browse the marketplace
+1. Pick an offer and pay.
+2. Your payment is held by gamerarea, not by the seller.
+3. The seller delivers through the order chat.
+4. You check it and confirm. Only then does the seller get paid.
 
-| Category | What you get |
-| --- | --- |
-| [Game accounts](https://gamerarea.gg/accounts) | Starter, ranked and collector accounts with a handover checklist |
-| [Gold & currency](https://gamerarea.gg/currency) | In-game gold and currency for MMOs and live-service games |
-| [Items](https://gamerarea.gg/items) | Skins, gear and rare items, traded player to player |
-| [Top-ups](https://gamerarea.gg/top-up) | Direct top-ups for mobile and PC games |
-| [Game keys](https://gamerarea.gg/keys) | Steam, PlayStation, Xbox and Nintendo keys from licensed suppliers |
-| [Gift cards](https://gamerarea.gg/gift-cards) | Store and platform gift cards with instant delivery |
-| [Coaching](https://gamerarea.gg/coaching) · [Game buddy](https://gamerarea.gg/game-buddy) | Learn from or play with experienced players |
+## Selling
 
-<img src="./assets/how-it-works.svg" alt="How it works: pick an offer, pay safely, get delivered, confirm" width="100%">
+Anyone can open a seller account and list accounts, currency or items. Sellers move up through levels (Verified, Trusted, Top, Elite) as they complete orders.
 
-<img src="./assets/trust.svg" alt="Buyer protection: held payments, seller levels, order chat, disputes" width="100%">
+## Links
 
-### Sell on gamerarea
+[Website](https://gamerarea.gg) · [Discord](https://discord.gg/ZhyvaxYXN9) · [YouTube](https://www.youtube.com/@gamerareagg) · [LinkedIn](https://www.linkedin.com/company/gamerarea-gg/) · support@gamerarea.gg
 
-Have accounts, currency or items to sell? Open a seller account, list your offers and get paid after each confirmed delivery. Seller levels (Verified, Trusted, Top, Elite) grow with your completed orders.
-
-### The gamerarea family
-
-Rank boosting for League of Legends and Valorant lives on our boosting site, **[eloboost.gg](https://eloboost.gg)** ([GitHub](https://github.com/eloboost)).
-
-<p align="center"><sub>gamerarea.gg is operated by Digital Gaming Services LLC. Game names and trademarks belong to their owners.</sub></p>
+Looking for rank boosting? That is on our sister site **[eloboost.gg](https://eloboost.gg)**.
